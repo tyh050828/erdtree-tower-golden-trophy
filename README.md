@@ -8,6 +8,8 @@
 
 如果你在雾林听见咆哮，别喝药，别回头，跑。
 
+（目前只在卢恩熊的模型上更改肤色，添加两只角，读指令发射斗气炮）
+
 基于 [黄金树爬塔 Mod 模板](https://github.com/tamikip/erdtree-tower-mod-template)。启动器创意工坊按仓库 Topic `erdtree-tower-mod` 和根目录 `erdtree-tower-mod.json` 识别这个扩展。推送 `v*` 标签后，GitHub Actions 编译 `golden_trophy_plugin.dll` 并放到 Release，启动器即可一键安装到 `plugins/`。
 
 - 插件 ID：`tyh050828.golden_trophy`
