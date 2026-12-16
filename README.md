@@ -8,6 +8,8 @@
 
 如果你在雾林听见咆哮，别喝药，别回头，跑。
 
+灵感来源于怪猎金狮子，套用卢恩熊的基础，仅更改的一点外貌，毛发颜色以及技能
+
 # 安装方法：直接覆盖爬塔
 
 基于 [黄金树爬塔 Mod 模板](https://github.com/tamikip/erdtree-tower-mod-template)。启动器创意工坊仍会按 Topic `erdtree-tower-mod` 和根目录 `erdtree-tower-mod.json` 显示这个条目。仓库没有带 `.dll` 或 `.zip` 的 Release，启动器只显示「暂无发布包」，不能一键安装。
