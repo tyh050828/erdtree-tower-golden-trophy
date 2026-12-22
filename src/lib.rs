@@ -35,7 +35,7 @@ pub extern "C" fn erdtree_tower_plugin_init(api: *const TowerPluginApiV1) -> i32
     }
     let desc = TowerModDesc {
         id: c"tyh050828.golden_trophy".as_ptr(),
-        version: c"1.1.1".as_ptr(),
+        version: c"1.2.0".as_ptr(),
         name: c"激昂卢恩熊 · 你是黄金奖杯？".as_ptr(),
         author: c"蓝波大人".as_ptr(),
         scope: SCOPE_GAMEPLAY,
@@ -44,7 +44,7 @@ pub extern "C" fn erdtree_tower_plugin_init(api: *const TowerPluginApiV1) -> i32
     if handle <= 0 {
         return handle;
     }
-    (host.log_message)(handle, c"golden trophy v1.1.1 loaded".as_ptr());
+    (host.log_message)(handle, c"golden trophy v1.2.0 loaded".as_ptr());
     0
 }
 
@@ -55,7 +55,7 @@ mod tests {
         let manifest = include_str!("../erdtree-tower-mod.json");
         assert!(manifest.contains("\"id\": \"tyh050828.golden_trophy\""));
         assert!(manifest.contains("\"name\": \"激昂卢恩熊 · 你是黄金奖杯？\""));
-        assert!(manifest.contains("\"version\": \"1.1.1\""));
+        assert!(manifest.contains("\"version\": \"1.2.0\""));
         assert!(manifest.contains("2.6.1 正式版 v146"));
         assert!(manifest.contains("如果你在雾林听见咆哮，别喝药，别回头，跑。"));
     }
